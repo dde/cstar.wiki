@@ -1,7 +1,7 @@
 Welcome to the cstar wiki!
 
 Currently an informal, unstructured, and incomplete set of notes on the internal operation of the Cstar compiler/interpreter
-
+<pre>
 Block Table cs_compile.h
     struct BTABREC
     {
@@ -749,7 +749,7 @@ GETVAR()
     else
       for KONSTANT ADR is TAB[variable].ADR
 
-
+</pre>
 
 
 
